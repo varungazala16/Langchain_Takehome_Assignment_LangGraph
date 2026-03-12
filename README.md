@@ -17,12 +17,12 @@ The agent executes across a 3-node LangGraph cyclic workflow:
 
 The output report natively tracks LangGraph state inside an `AIMessage` history and automatically undergoes statistical Ragas evaluations scoring the system against **Faithfulness** and **Answer Relevancy**.
 
-## 🚀 Setup Instructions
+## Setup Instructions
 
 1. **Clone the repository and move to directory:**
    ```bash
    git clone <your-repo>
-   cd Langchain_Assignment
+   cd <YOUR_FOLDER>
    ```
 
 2. **Initialize a Virtual Environment & Install Dependencies:**
@@ -40,7 +40,7 @@ The output report natively tracks LangGraph state inside an `AIMessage` history 
    EXA_API_KEY=your-exa-api-key
    ```
 
-## 🛠️ Execution & Configurations
+## Execution & Configurations
 
 Run the agent dynamically via the terminal. It strictly utilizes streaming output (`agent.stream()`) to give progress updates (e.g., *"Agent is planning sub-queries..."*).
 
@@ -62,6 +62,6 @@ initial_state = {
 }
 ```
 
-## 🧠 Evaluation
+## Evaluation
 
 After generating the markdown report, `evaluate.py` will autonomously process the original query, the aggregated web context strings, and the AI's final system report against **Ragas**. It checks to verify the AI did not hallucinate (`Faithfulness`) and addressed the exact question (`Answer Relevancy`) natively inside the terminal!
